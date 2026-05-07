@@ -1,0 +1,180 @@
+/*
+===================================================
+BWP401: دليل فعاليات إدلب الأثرية - ملف الأنماط المخصص (styles.css)
+الأنماط مخصصة لدعم الوضع الداكن (Dark Mode) وتستخدم ألوان أثرية/صحراوية (الذهب والتراب)
+===================================================
+*/
+
+/* ----------------------------------
+    1. الألوان الأساسية والمتغيرات (الأثرية/الصحراوية)
+    ---------------------------------- */
+
+:root {
+    /* الألوان الأساسية - الوضع الفاتح (Light Mode) */
+    --primary-color: #A47B49; /* لون ذهبي قديم/بني تدْمُري (للعناوين والأيقونات) */
+    --secondary-accent: #ffc300; /* أصفر ذهبي ساطع (للتمييز والزرار) */
+    --bg-light: #f8f9fa; /* خلفية بيضاء مائلة للسكري/الرملي الفاتح */
+    --text-primary: #343a40; /* نص داكن */
+    --text-secondary: #6c757d;
+}
+
+[data-bs-theme="dark"] {
+    /* الألوان الأساسية - الوضع الداكن (Dark Mode) */
+    --primary-color: #e5c100; /* ذهبي ساطع (للعناوين والأيقونات) */
+    --secondary-accent: #ffdb58; /* أصفر فاتح للتمييز */
+    --secondary-color: #1e1e1e; /* خلفية داكنة جداً */
+    --bg-light: #2c2c2c; /* خلفية داكنة (لون حجري داكن) */
+    --text-primary: #f8f9fa; /* نص أبيض */
+    --text-secondary: #adb5bd; /* نص رمادي فاتح */
+}
+
+body {
+    font-family: 'Tajawal', 'Cairo', sans-serif;
+    line-height: 1.7;
+    background-color: var(--bg-light);
+    color: var(--text-primary);
+    direction: rtl; 
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    /* استخدام اللون الأساسي الجديد (الذهبي/البني) */
+    color: var(--primary-color);
+    transition: color 0.3s;
+}
+
+/* ----------------------------------
+    2. تخصيص الأجزاء
+    ---------------------------------- */
+
+.hero-section {
+    background-color: var(--bg-light) !important;
+    /* استخدام اللون الثانوي للحدود (الذهبي) */
+    border-bottom: 3px solid var(--secondary-accent);
+}
+
+.hero-section h1 {
+    color: var(--primary-color) !important;
+}
+
+/* ----------------------------------
+    3. تخصيص شريط التنقل (Navbar)
+    ---------------------------------- */
+
+#mainNavbar .nav-link {
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#mainNavbar .nav-link:hover,
+#mainNavbar .nav-link.active {
+    /* استخدام اللون الأساسي الجديد (الذهبي/البني) */
+    color: var(--primary-color) !important;
+}
+
+/* تم تعديل هذا الجزء ليعمل مع نظام الألوان الجديد */
+.text-dark {
+    color: var(--text-primary) !important; /* النص الأسود/الأبيض العادي */
+}
+/* تعديل النص الأصفر / التحذيري ليتناسب مع الألوان الجديدة في ملفات HTML */
+.text-warning {
+    color: var(--secondary-accent) !important; 
+}
+.btn-warning {
+    background-color: var(--secondary-accent) !important;
+    border-color: var(--secondary-accent) !important;
+}
+/* التأكد من أن النص على الخلفية الذهبية يبقى داكناً */
+.btn-warning:hover {
+    color: #000000 !important; 
+}
+
+
+/* إصلاح التداخل في زر Toggle */
+.form-check-input {
+    cursor: pointer;
+    z-index: 1001;
+}
+
+#toggleLabel {
+    /* استخدام لون التمييز الثانوي (الذهبي) لزر التبديل */
+    color: var(--secondary-accent) !important; 
+    font-weight: 600;
+    cursor: pointer;
+    z-index: 1000;
+    padding-left: 0.5rem; 
+    margin-right: 50px;
+}
+
+/* ----------------------------------
+    4. تخصيص الأزرار (Buttons)
+    ---------------------------------- */
+
+.btn-category-pill {
+    /* استخدام لون التمييز الثانوي (الذهبي) لـ Pill */
+    color: var(--secondary-accent);
+    border: 1px solid var(--secondary-accent);
+    background-color: transparent;
+    border-radius: 50px;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-category-pill:hover,
+.btn-category-pill.active {
+    /* الخلفية تصبح ذهبية مع نص داكن */
+    background-color: var(--secondary-accent);
+    color: #000000 !important; /* الأسود أو لون داكن دائم */
+    transform: scale(1.05);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ----------------------------------
+    5. تخصيص البطاقات (Cards)
+    ---------------------------------- */
+
+.card {
+    background-color: var(--bg-light); 
+    transition: background-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    /* تغيير لون الحدود لتتماشى مع الطابع الأثري */
+    border: 1px solid var(--text-secondary); 
+}
+
+.card .card-footer {
+    background-color: var(--bg-light);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ----------------------------------
+    6. التذييل (Footer)
+    ---------------------------------- */
+
+.social-links-custom a {
+    color: var(--text-secondary);
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.social-links-custom a:hover {
+    /* استخدام اللون الأساسي الجديد (الذهبي/البني) */
+    color: var(--primary-color) !important; 
+    transform: translateY(-2px);
+}
+
+.card img {
+    width: 100%; /* بدل 400% */
+    height: 220px; /* ارتفاع مناسب ومتناسق */
+    object-fit: cover; /* يحافظ على شكل الصورة */
+    border-radius: 10px;
+}

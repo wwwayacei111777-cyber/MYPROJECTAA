@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - فعاليات الجامعة</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg" id="mainNavbar">
+            <div class="container">
+            
+                <a class="navbar-brand text-warning fw-bold" href="index.html">
+                    <i class="fas fa-landmark me-2"></i>  الرئيسية
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="event.html">تفاصيل</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">استعراض الفعاليات</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">عن الدليل</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-sm btn-outline-warning text-dark fw-bold active" aria-current="page" href="contact.html">تواصل معنا</a>
+                        </li>
+                        <li class="nav-item ms-lg-3">
+                            <div class="form-check form-switch d-flex align-items-center mt-2 mt-lg-0 pt-1">
+                                <input class="form-check-input" type="checkbox" id="modeLangToggle" role="switch">
+                                <label class="form-check-label ms-2" for="modeLangToggle" id="toggleLabel">
+                                    <i class="fas fa-moon me-1"></i>/AR
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main id="mainContent">
+        <section class="hero-section text-center py-5 bg-light-subtle">
+            <div class="container py-4">
+                <h1 class="display-6 fw-bold mb-3 text-primary">تواصل معنا</h1>
+                <p class="lead text-secondary">نحن نستقبل استفساراتكم واقتراحاتكم حول فعاليات الجامعة.</p>
+            </div>
+        </section>
+
+        <section class="container my-5">
+            <div class="row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <h2 class="mb-4 text-warning">أرسل رسالة مباشرة</h2>
+
+                    <!-- Alert Box -->
+                    <div id="alertBox"></div>
+
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">الاسم الكامل</label>
+                            <input type="text" class="form-control" id="name" name="name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="email" name="email">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">الموضوع</label>
+                            <select id="subject" name="subject" class="form-select">
+                                <option>استفسار عن فعالية</option>
+                                <option>اقتراح فعالية جديدة</option>
+                                <option>دعم تقني</option>
+                                <option>أخرى</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="message" class="form-label">الرسالة</label>
+                            <textarea class="form-control" id="message" name="message" rows="5"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-warning text-dark fw-bold">
+                            <i class="fas fa-paper-plane me-2"></i> إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h2 class="mb-4 text-warning">معلومات الاتصال</h2>
+                    <p class="lead"><i class="fas fa-map-marker-alt me-2 text-primary"></i> سوريا.</p>
+                    <p class="lead">
+                        <i class="fas fa-envelope me-2 text-primary"></i> 
+                        <a href="mailto:info@svu-events.com" class="text-decoration-none">info@svu-events.com</a>
+                    </p>
+                    <p class="lead"><i class="fas fa-phone me-2 text-primary"></i> +963 9X XXX XXXX</p>
+
+                    <h5 class="mt-5 text-warning">تابعنا على شبكات التواصل</h5>
+                    <div class="social-links-custom mt-3">
+                        <a href="#" class="text-primary me-3"><i class="fab fa-facebook-f fa-2x"></i></a>
+                        <a href="#" class="text-primary me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-primary me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="text-warning">فعاليات الجامعة</h5>
+                    <p class="small">بوابة لاستكشاف أجمل الفعاليات الجامعة.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-warning">روابط سريعة</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-white-50">الرئيسية</a></li>
+                        <li><a href="events.html" class="text-white-50">استعراض الفعاليات</a></li>
+                        <li><a href="about.html" class="text-white-50">عن الدليل</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-warning">تواصل معنا</h5>
+                    <p class="small">البريد الإلكتروني: info@svu-events.com</p>
+                    <div class="social-links-custom">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-warning">
+            <div class="text-center small">
+                <p class="mb-0">© 2026 دليل فعاليات الجامعة. جميع الحقوق محفوظة.</p>
+                <p class="text-muted mt-1">مشروع مقرر BWP401 | فريق العمل: [asma_302491 ,seedra_284999, Mais_287874 , zeena_305660 , aya_356022 ]</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <!-- Alerts Script -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+            const alertBox = document.getElementById("alertBox");
+
+            alertBox.innerHTML = "";
+
+            if (name === "" || email === "" || message === "") {
+                alertBox.innerHTML = `
+                    <div class="alert alert-danger alert-dismissible fade show" role="alert">
+                        ⚠️ الرجاء تعبئة جميع الحقول.
+                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                    </div>
+                `;
+                return;
+            }
+
+            alertBox.innerHTML = `
+                <div class="alert alert-success alert-dismissible fade show" role="alert">
+                    ✅ تم إرسال رسالتك بنجاح.
+                    <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                </div>
+            `;
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>

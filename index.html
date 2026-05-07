@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فعاليات الجامعة</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-lg" id="mainNavbar">
+            <div class="container">
+
+                <a class="navbar-brand text-warning fw-bold" href="index.html">
+                    <i class="fas fa-landmark me-2"></i> الرئيسية 
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="event.html">تفاصيل</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="events.html">استعراض الفعاليات</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">عن الدليل</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link btn btn-sm btn-outline-warning text-dark fw-bold" href="contact.html">
+                                تواصل معنا
+                            </a>
+                        </li>
+
+                         <li class="nav-item ms-lg-3">
+                            <div class="form-check form-switch d-flex align-items-center mt-2 mt-lg-0 pt-1">
+                                <input class="form-check-input" type="checkbox" id="modeLangToggle" role="switch">
+                                <label class="form-check-label ms-2" for="modeLangToggle" id="toggleLabel">
+                                    <i class="fas fa-moon me-1"></i>\AB
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="container mt-4">
+
+       <section class="text-center mb-5">
+         <h1>Svu Events Guide</h1>
+        <h1 class="display-5 fw-bold" data-translate="hero.featured">الفعاليات البارزة هذا الأسبوع</h1>
+        <p class="lead" data-translate="hero.explore-events">استكشف أبرز الفعاليات في جامعتنا</p>
+    </section>
+
+    <section class="mb-5">
+       
+        <div id="featuredCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner rounded shadow">
+                <div class="carousel-item active">
+                    <img src="img/programing.webp" class="d-block w-100" alt="مسابقة برمجية">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5 data-translate="event1.title">مسابقات البرمجة</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/image.jpg" class="d-block w-100" alt="فعالية ثقافية">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5 data-translate="event2.title">مسابقة ثقافية بجوائز مادية</h5>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="img/download.webp" class="d-block w-100" alt="فعاليات رياضية">
+                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded">
+                        <h5 data-translate="event3.title">فعاليات رياضية</h5>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+    <section>
+        <h2>لاتفوت المتعة: فعاليات الأسبوع</h2>
+        <div class="row" id="eventsList">
+    <div class="col-md-4 mb-3" data-category="رياضة">
+        <div class="card h-100 shadow-sm">
+            <img src="img/image.jpg" class="card-img-top" alt="بطولة كرة القدم">
+            <div class="card-body">
+                <h5 class="card-title text-primary">بطولة كرة القدم</h5>
+                <p class="card-text small">فعالية رياضية ممتعة لطلاب الجامعة.</p>
+                <a href="event.html" class="btn btn-warning btn-sm text-white">تفاصيل</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3" data-category="برمجة">
+        <div class="card h-100 shadow-sm">
+            <img src="img/programing.webp" class="card-img-top" alt="ورشة تطوير ويب">
+            <div class="card-body">
+                <h5 class="card-title text-primary">ورشة تطوير ويب</h5>
+                <p class="card-text small">تعلم أساسيات HTML و CSS و Bootstrap.</p>
+                <a href="event.html" class="btn btn-warning btn-sm text-white">تفاصيل</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-4 mb-3" data-category="ثقافة">
+        <div class="card h-100 shadow-sm">
+            <img src="img/download.webp" class="card-img-top" alt="ندوة ثقافية">
+            <div class="card-body">
+                <h5 class="card-title text-primary">ندوة ثقافية</h5>
+                <p class="card-text small">لقاء فكري يجمع الطلاب والمثقفين.</p>
+                <a href="event.html" class="btn btn-warning btn-sm text-white">تفاصيل</a>
+            </div>
+        </div>
+    </div>
+</div>
+    </section>
+
+    <section>
+        <h2>التصنيفات</h2>
+        <button class="btn btn-warning m-1" onclick="filterEvents('all')">الكل</button>
+        <button class="btn btn-warning m-1" onclick="filterEvents('رياضة')">رياضة</button>
+        <button class="btn btn-warning m-1" onclick="filterEvents('برمجة')">برمجة</button>
+        <button class="btn btn-warning m-1" onclick="filterEvents('ثقافة')">ثقافة</button>
+    </section>
+
+    <hr>
+
+    <h2 class="mt-5 mb-4 text-warning">فريق العمل</h2>
+    <p>هذا المشروع هو جزء من متطلبات مقرر <strong>BWP401</strong>، بإشراف الدكتور باسل الخطيب</p>
+
+    <ul class="list-unstyled fw-bold text-secondary">
+        <li><i class="fas fa-user-circle me-2"></i>أسماء كتانجي asma_302491</li>
+        <li><i class="fas fa-user-circle me-2"> </i>سيدره زيتون  seedra_284999</li>
+        <li><i class="fas fa-user-circle me-2"></i>ميس صبح Mais_287874</li>
+        <li><i class="fas fa-user-circle me-2"></i> زينة محمد أديب البيتموني zeena_305660</li>
+        <li><i class="fas fa-user-circle me-2"></i> آية الحوت aya_356022</li>
+    </ul>
+
+    </main>
+
+    
+
+    <script>
+        function filterEvents(category) {
+            let events = document.querySelectorAll("#eventsList li");
+
+            events.forEach(function (event) {
+                if (category === "all") {
+                    event.style.display = "list-item";
+                } else if (event.getAttribute("data-category") === category) {
+                    event.style.display = "list-item";
+                } else {
+                    event.style.display = "none";
+                }
+            });
+        }
+    </script>
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5 class="text-warning">فعاليات الجامعة</h5>
+                    <p class="small">بوابة لاستكشاف أجمل الفعاليات الجامعة </p>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-warning">روابط سريعة</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="index.html" class="text-white-50">الرئيسية</a></li>
+                        <li><a href="events.html" class="text-white-50">استعراض الفعاليات</a></li>
+                        <li><a href="about.html" class="text-white-50"> تفاصيل الفعاليات</a></li>
+                        <li><a href="about.html" class="text-white-50">عن الدليل </a></li>
+                        <li><a href="about.html" class="text-white-50">اتصل بنا</a></li>
+                </div>
+                <div class="col-md-4">
+                    <h5 class="text-warning">تواصل معنا</h5>
+                    <p class="small">البريد الإلكتروني: info@svu-events.com</p>
+                    <div class="social-links-custom">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook-f fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-lg"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-instagram fa-lg"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-warning">
+            <div class="text-center small">
+                <p class="mb-0">© 2026 دليل فعاليات الجامعة. جميع الحقوق محفوظة.</p>
+                <p class="text-muted mt-1" >مشروع مقرر BWP401 | فريق العمل: [asma_302491 , seedra_284999 , Mais_287874, zeena_305660 , aya_356022 ]</p>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
